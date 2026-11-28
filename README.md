@@ -32,11 +32,7 @@ The dashboard includes six analytical modules:
 
 ## Dashboard Screenshots
 
-### Light Theme
-![ApnoMart Dashboard - Light Theme](dashboard-light.png)
-
-### Dark Theme
-![ApnoMart Dashboard - Dark Theme](dashboard-dark.png)
+dashboard.png
 
 ## Three Strategic Insights
 

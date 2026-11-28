@@ -32,7 +32,7 @@ The dashboard includes six analytical modules:
 
 ## Dashboard Screenshots
 
-dashboard.png
+![ApnoMart Executive Dashboard](dashboard.png)
 
 ## Three Strategic Insights
 

@@ -1,0 +1,45 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+
+# Original internship dataset protection (root and uploads)
+/apnomart-sales-data.csv
+apnomart-sales-data.csv
+
+# Dataset & Session Cache Isolation
+backend/data/sessions/*
+!backend/data/sessions/.gitkeep
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+*.parquet
+*.csv
+*.xlsx
+*.xls
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ruff cache
+.ruff_cache/
